@@ -21,7 +21,7 @@ permissions:
 # Copilot Triage's own workflow does the rest, and updates with its v0 tag.
 jobs:
   settle:
-    uses: crmne/copilot-triage/.github/workflows/settle.yml@v0
+    uses: crmne/copilot-triage/.github/workflows/settle.yml@da40025ec5ef48aecd6080893734b526a24e8850 # v0
     secrets: inherit
     with:
       tag: ${{ inputs.tag || github.event.release.tag_name }}
